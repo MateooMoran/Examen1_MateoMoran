@@ -1,0 +1,40 @@
+export const AppColors = {
+  light: {
+    primary: '#7C3AED', // morado vibrante telecom
+    secondary: '#3B82F6', // azul brillante
+    accent: '#10B981', // verde éxito
+    background: '#F9FAFB',
+    card: '#FFFFFF',
+    text: '#111827',
+    textSecondary: '#6B7280',
+    muted: '#9CA3AF',
+    border: '#E5E7EB',
+    surface: '#F3F4F6',
+    buttonText: '#FFFFFF',
+    danger: '#EF4444',
+    warning: '#F59E0B',
+    success: '#10B981',
+    shadow: 'rgba(0, 0, 0, 0.08)',
+    gradient1: '#7C3AED',
+    gradient2: '#3B82F6',
+  },
+  dark: {
+    primary: '#A78BFA',
+    secondary: '#60A5FA',
+    accent: '#34D399',
+    background: '#111827',
+    card: '#1F2937',
+    text: '#F9FAFB',
+    textSecondary: '#D1D5DB',
+    muted: '#9CA3AF',
+    border: '#374151',
+    surface: '#1F2937',
+    buttonText: '#FFFFFF',
+    danger: '#F87171',
+    warning: '#FBBF24',
+    success: '#34D399',
+    shadow: 'rgba(0, 0, 0, 0.4)',
+    gradient1: '#A78BFA',
+    gradient2: '#60A5FA',
+  },
+} as const;

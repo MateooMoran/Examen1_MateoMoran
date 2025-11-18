@@ -1,0 +1,17 @@
+{
+  "extends": "expo/tsconfig.base",
+  "compilerOptions": {
+    "strict": true,
+    "paths": {
+      "@/*": [
+        "./*"
+      ]
+    }
+  },
+  "include": [
+    "**/*.ts",
+    "**/*.tsx",
+    ".expo/types/**/*.ts",
+    "expo-env.d.ts"
+, "src/presentation/context/authContext.js", "src/data/services/supabaseClient.js", "src/domain/useCases/authService.js", "src/domain/useCases/chatService.js", "src/domain/useCases/contratacionService.js", "src/domain/useCases/planService.js"  ]
+}
